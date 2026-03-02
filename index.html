@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>محصول (Mahsol) - Pitch Deck</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Reveal.js CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+        font-family: "Cairo", sans-serif;
+        background-color: #051a0e; /* Dark green background */
+      }
+
+      * {
+        word-break: keep-all !important;
+        overflow-wrap: normal !important;
+      }
+
+      #bg-canvas {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: -1;
+        opacity: 0.7;
+      }
+
+      /* Reveal.js overrides */
+      .reveal {
+        font-family: "Cairo", sans-serif;
+      }
+      .reveal h1,
+      .reveal h2,
+      .reveal h3,
+      .reveal h4,
+      .reveal h5,
+      .reveal h6 {
+        font-family: "Cairo", sans-serif;
+        text-transform: none;
+        font-weight: 700;
+        color: #ffffff;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+      }
+      .reveal p,
+      .reveal li,
+      .reveal div {
+        color: #e2e8f0;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+      }
+
+      .text-glow {
+        text-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+      }
+
+      /* Ensure Tailwind classes work inside Reveal.js */
+      .reveal .slides section {
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="reveal">
+      <div class="slides">
+        <!-- Slide 1 -->
+        <section>
+          <h1
+            class="text-7xl md:text-9xl font-black text-green-400 mb-4 text-glow"
+          >
+            محصول
+          </h1>
+          <h2 class="text-4xl md:text-6xl font-bold text-white mb-8">
+            التوأم الرقمي لمزرعتك
+          </h2>
+          <p class="text-2xl md:text-3xl text-gray-300 mt-12">
+            حوّل التخمين إلى يقين.
+          </p>
+        </section>
+
+        <!-- Slide 2 -->
+        <section>
+          <h2 class="text-5xl md:text-6xl font-bold text-white mb-12">
+            المشكلة: ثالوث الخسارة
+          </h2>
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl mx-auto"
+          >
+            <div
+              class="bg-black/40 p-8 rounded-2xl border border-red-500/30 backdrop-blur-sm"
+            >
+              <div class="text-6xl mb-4">🔴</div>
+              <h3 class="text-3xl font-bold text-red-400 mb-4">
+                العمى التشخيصي
+              </h3>
+              <p class="text-xl text-gray-300">تأخر اكتشاف الآفات</p>
+            </div>
+            <div
+              class="bg-black/40 p-8 rounded-2xl border border-blue-500/30 backdrop-blur-sm"
+            >
+              <div class="text-6xl mb-4">💧</div>
+              <h3 class="text-3xl font-bold text-blue-400 mb-4">هدر المياه</h3>
+              <p class="text-xl text-gray-300">ري عشوائي بلا بيانات</p>
+            </div>
+            <div
+              class="bg-black/40 p-8 rounded-2xl border border-yellow-500/30 backdrop-blur-sm"
+            >
+              <div class="text-6xl mb-4">💸</div>
+              <h3 class="text-3xl font-bold text-yellow-400 mb-4">
+                جشع الوسطاء
+              </h3>
+              <p class="text-xl text-gray-300">ضياع أرباح المزارع</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 3 -->
+        <section>
+          <h2 class="text-5xl md:text-6xl font-bold text-white mb-12">
+            الحل: ذكاء اصطناعي في جيب المزارع
+          </h2>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-12 w-full max-w-5xl mx-auto"
+          >
+            <div
+              class="bg-black/40 p-10 rounded-3xl border border-green-500/40 backdrop-blur-md transform transition hover:scale-105"
+            >
+              <div class="text-7xl mb-6">📸</div>
+              <h3 class="text-4xl font-bold text-green-400 mb-4">عدسة محصول</h3>
+              <p class="text-2xl text-gray-300">تشخيص فوري للأمراض</p>
+            </div>
+            <div
+              class="bg-black/40 p-10 rounded-3xl border border-cyan-500/40 backdrop-blur-md transform transition hover:scale-105"
+            >
+              <div class="text-7xl mb-6">🌤️</div>
+              <h3 class="text-4xl font-bold text-cyan-400 mb-4">حاسبة العطش</h3>
+              <p class="text-2xl text-gray-300">ري ذكي موجه بالطقس</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 4 -->
+        <section>
+          <h2 class="text-5xl md:text-6xl font-bold text-white mb-12">
+            الاستدامة المالية
+            <span
+              class="text-3xl text-gray-400"
+              style="direction: ltr; display: inline-block"
+              >(Business Model)</span
+            >
+          </h2>
+          <div class="flex flex-col gap-6 w-full max-w-4xl mx-auto text-right">
+            <div
+              class="bg-black/50 p-6 rounded-xl border-r-4 border-green-500 flex items-center gap-6"
+            >
+              <div class="text-5xl">🆓</div>
+              <div>
+                <h3 class="text-3xl font-bold text-white mb-2">
+                  للمزارع: مجاني دائماً
+                </h3>
+                <p
+                  class="text-xl text-green-400"
+                  style="direction: ltr; text-align: right"
+                >
+                  (Freemium)
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-black/50 p-6 rounded-xl border-r-4 border-blue-500 flex items-center gap-6"
+            >
+              <div class="text-5xl">🏢</div>
+              <div>
+                <h3 class="text-3xl font-bold text-white mb-2">
+                  للشركات والحكومات
+                </h3>
+                <p class="text-xl text-blue-400">بيع بيانات وتنبؤات المحاصيل</p>
+              </div>
+            </div>
+            <div
+              class="bg-black/50 p-6 rounded-xl border-r-4 border-yellow-500 flex items-center gap-6"
+            >
+              <div class="text-5xl">🛒</div>
+              <div>
+                <h3 class="text-3xl font-bold text-white mb-2">المتجر</h3>
+                <p class="text-xl text-yellow-400">
+                  عمولة من مبيعات الأسمدة المعتمدة
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 5 -->
+        <section>
+          <h2 class="text-5xl md:text-6xl font-bold text-white mb-12">
+            الرؤية المستقبلية
+          </h2>
+          <ul
+            class="text-3xl md:text-4xl space-y-8 text-right inline-block list-none p-0 m-0"
+          >
+            <li class="flex items-center gap-4">
+              <span class="text-5xl">📡</span>
+              <span
+                ><strong class="text-green-400">رادار المجتمع:</strong> إنذار
+                مبكر للآفات</span
+              >
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="text-5xl">🤝</span>
+              <span
+                ><strong class="text-blue-400">بورصة محصول:</strong> ربط مباشر
+                بالمصانع</span
+              >
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="text-5xl">📱</span>
+              <span
+                ><strong
+                  class="text-purple-400"
+                  style="direction: ltr; display: inline-block"
+                  >Offline Edge AI:</strong
+                >
+                يعمل بلا إنترنت</span
+              >
+            </li>
+          </ul>
+        </section>
+
+        <!-- Slide 6 -->
+        <section>
+          <h2 class="text-5xl md:text-6xl font-bold text-white mb-12">
+            الأثر وأهداف التنمية
+            <span
+              class="text-3xl text-gray-400"
+              style="direction: ltr; display: inline-block"
+              >(SDGs)</span
+            >
+          </h2>
+          <div
+            class="flex flex-wrap justify-center gap-8 text-3xl md:text-5xl font-bold"
+          >
+            <div
+              class="bg-green-900/40 px-8 py-6 rounded-2xl border border-green-500/50 text-green-400"
+            >
+              + إنتاجية
+            </div>
+            <div
+              class="bg-blue-900/40 px-8 py-6 rounded-2xl border border-blue-500/50 text-blue-400"
+            >
+              - هدر مياه
+            </div>
+            <div
+              class="bg-yellow-900/40 px-8 py-6 rounded-2xl border border-yellow-500/50 text-yellow-400"
+            >
+              + تمكين صغار المزارعين
+            </div>
+          </div>
+        </section>
+
+        <!-- Slide 7 -->
+        <section>
+          <h2
+            class="text-6xl md:text-8xl font-black text-green-400 mb-8 text-glow"
+          >
+            فريق محصول
+          </h2>
+          <p class="text-3xl md:text-5xl text-white font-bold">
+            التقنية جاهزة.. شاركونا في زراعة المستقبل!
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+
+    <script>
+      // --- Reveal.js Initialization ---
+      Reveal.initialize({
+        controls: true,
+        progress: true,
+        center: true,
+        hash: true,
+        transition: "fade", // 'slide', 'fade', 'convex', 'concave', 'zoom'
+        rtl: true,
+        keyboard: true,
+        overview: true,
+      });
+
+      // Ensure the window is focused so keyboard events work immediately
+      window.focus();
+      document.addEventListener("click", () => window.focus());
+
+      // --- Three.js Background Setup ---
+      const canvas = document.getElementById("bg-canvas");
+      const scene = new THREE.Scene();
+
+      // Add subtle fog to blend particles into the distance
+      scene.fog = new THREE.FogExp2(0x051a0e, 0.0015);
+
+      const camera = new THREE.PerspectiveCamera(
+        75,
+        window.innerWidth / window.innerHeight,
+        0.1,
+        2000,
+      );
+      camera.position.z = 400;
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas: canvas,
+        alpha: true,
+        antialias: true,
+      });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(window.devicePixelRatio);
+
+      // Particle System
+      const particleCount = 6000;
+      const geometry = new THREE.BufferGeometry();
+      const positions = new Float32Array(particleCount * 3);
+      const colors = new Float32Array(particleCount * 3);
+      const sizes = new Float32Array(particleCount);
+
+      const colorGreen = new THREE.Color(0x22c55e); // Tailwind green-500
+      const colorEarth = new THREE.Color(0xd97706); // Tailwind amber-600
+      const colorWater = new THREE.Color(0x0ea5e9); // Tailwind sky-500
+
+      for (let i = 0; i < particleCount; i++) {
+        // Positions
+        positions[i * 3] = (Math.random() - 0.5) * 2000;
+        positions[i * 3 + 1] = (Math.random() - 0.5) * 2000;
+        positions[i * 3 + 2] = (Math.random() - 0.5) * 2000;
+
+        // Colors (mix of green, earth, and water)
+        const rand = Math.random();
+        let mixedColor = new THREE.Color();
+        if (rand < 0.6) {
+          mixedColor.copy(colorGreen);
+        } else if (rand < 0.8) {
+          mixedColor.copy(colorEarth);
+        } else {
+          mixedColor.copy(colorWater);
+        }
+
+        // Add some variation to the colors
+        mixedColor.offsetHSL(0, 0, (Math.random() - 0.5) * 0.2);
+
+        colors[i * 3] = mixedColor.r;
+        colors[i * 3 + 1] = mixedColor.g;
+        colors[i * 3 + 2] = mixedColor.b;
+
+        // Sizes
+        sizes[i] = Math.random() * 2 + 0.5;
+      }
+
+      geometry.setAttribute(
+        "position",
+        new THREE.BufferAttribute(positions, 3),
+      );
+      geometry.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+      geometry.setAttribute("size", new THREE.BufferAttribute(sizes, 1));
+
+      // Custom shader material for glowing circular particles
+      const material = new THREE.PointsMaterial({
+        size: 3,
+        vertexColors: true,
+        blending: THREE.AdditiveBlending,
+        transparent: true,
+        opacity: 0.8,
+        sizeAttenuation: true,
+      });
+
+      // Create a circular texture programmatically for the particles
+      const createCircleTexture = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = 64;
+        canvas.height = 64;
+        const context = canvas.getContext("2d");
+
+        const gradient = context.createRadialGradient(32, 32, 0, 32, 32, 32);
+        gradient.addColorStop(0, "rgba(255,255,255,1)");
+        gradient.addColorStop(0.2, "rgba(255,255,255,0.8)");
+        gradient.addColorStop(0.5, "rgba(255,255,255,0.2)");
+        gradient.addColorStop(1, "rgba(0,0,0,0)");
+
+        context.fillStyle = gradient;
+        context.fillRect(0, 0, 64, 64);
+
+        const texture = new THREE.Texture(canvas);
+        texture.needsUpdate = true;
+        return texture;
+      };
+
+      material.map = createCircleTexture();
+
+      const particles = new THREE.Points(geometry, material);
+      scene.add(particles);
+
+      // Connecting lines (Data Flow effect)
+      // We'll create a secondary sparse particle system with lines
+      const lineParticleCount = 250;
+      const lineGeometry = new THREE.BufferGeometry();
+      const linePositions = new Float32Array(lineParticleCount * 3);
+      const lineVelocities = [];
+
+      for (let i = 0; i < lineParticleCount; i++) {
+        linePositions[i * 3] = (Math.random() - 0.5) * 800;
+        linePositions[i * 3 + 1] = (Math.random() - 0.5) * 800;
+        linePositions[i * 3 + 2] = (Math.random() - 0.5) * 800;
+
+        lineVelocities.push({
+          x: (Math.random() - 0.5) * 1.5,
+          y: (Math.random() - 0.5) * 1.5,
+          z: (Math.random() - 0.5) * 1.5,
+        });
+      }
+
+      lineGeometry.setAttribute(
+        "position",
+        new THREE.BufferAttribute(linePositions, 3),
+      );
+
+      // Lines material
+      const linesMaterial = new THREE.LineBasicMaterial({
+        color: 0x22c55e,
+        transparent: true,
+        opacity: 0.15,
+      });
+
+      // We will update lines in the render loop
+      const linesMesh = new THREE.LineSegments(
+        new THREE.BufferGeometry(),
+        linesMaterial,
+      );
+      scene.add(linesMesh);
+
+      // Mouse Interaction
+      let mouseX = 0;
+      let mouseY = 0;
+      let targetX = 0;
+      let targetY = 0;
+
+      const windowHalfX = window.innerWidth / 2;
+      const windowHalfY = window.innerHeight / 2;
+
+      document.addEventListener("mousemove", (event) => {
+        mouseX = (event.clientX - windowHalfX) * 0.5;
+        mouseY = (event.clientY - windowHalfY) * 0.5;
+      });
+
+      // Animation Loop
+      let time = 0;
+
+      function animate() {
+        requestAnimationFrame(animate);
+        time += 0.003; // Faster animation
+
+        // Parallax effect based on mouse
+        targetX = mouseX * 0.5;
+        targetY = mouseY * 0.5;
+
+        camera.position.x += (targetX - camera.position.x) * 0.05;
+        camera.position.y += (-targetY - camera.position.y) * 0.05;
+        camera.lookAt(scene.position);
+
+        // Rotate main particle system slowly
+        particles.rotation.y = time * 0.15;
+        particles.rotation.x = time * 0.08;
+
+        // Update line particles
+        const positions = lineGeometry.attributes.position.array;
+        for (let i = 0; i < lineParticleCount; i++) {
+          positions[i * 3] += lineVelocities[i].x;
+          positions[i * 3 + 1] += lineVelocities[i].y;
+          positions[i * 3 + 2] += lineVelocities[i].z;
+
+          // Bounce off boundaries
+          if (Math.abs(positions[i * 3]) > 400) lineVelocities[i].x *= -1;
+          if (Math.abs(positions[i * 3 + 1]) > 400) lineVelocities[i].y *= -1;
+          if (Math.abs(positions[i * 3 + 2]) > 400) lineVelocities[i].z *= -1;
+        }
+        lineGeometry.attributes.position.needsUpdate = true;
+
+        // Update connections
+        const linePositionsArray = [];
+        for (let i = 0; i < lineParticleCount; i++) {
+          for (let j = i + 1; j < lineParticleCount; j++) {
+            const dx = positions[i * 3] - positions[j * 3];
+            const dy = positions[i * 3 + 1] - positions[j * 3 + 1];
+            const dz = positions[i * 3 + 2] - positions[j * 3 + 2];
+            const distSq = dx * dx + dy * dy + dz * dz;
+
+            if (distSq < 15000) {
+              // Connection distance threshold
+              linePositionsArray.push(
+                positions[i * 3],
+                positions[i * 3 + 1],
+                positions[i * 3 + 2],
+                positions[j * 3],
+                positions[j * 3 + 1],
+                positions[j * 3 + 2],
+              );
+            }
+          }
+        }
+
+        linesMesh.geometry.setAttribute(
+          "position",
+          new THREE.Float32BufferAttribute(linePositionsArray, 3),
+        );
+
+        renderer.render(scene, camera);
+      }
+
+      animate();
+
+      // Handle Window Resize
+      window.addEventListener("resize", () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+    </script>
+  </body>
+</html>
